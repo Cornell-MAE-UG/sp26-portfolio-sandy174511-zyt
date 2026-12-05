@@ -9,7 +9,7 @@ image:
 
 #### Part A: R-1234yf Operating Pressures
 
-Both saturation temperatures are held fixed (T_e = 5 °C, T_c = 50 °C). Values from the R-1234yf saturated-temperature table:
+Both saturation temperatures are held fixed (<img src="https://latex.codecogs.com/svg.image?T_e=5^\circ\text{C}" />, <img src="https://latex.codecogs.com/svg.image?T_c=50^\circ\text{C}" />). Values from the R-1234yf saturated-temperature table:
 
 <img src="https://latex.codecogs.com/svg.image?P_1=P_4=P_{sat}(5^\circ\text{C})=3.73\ \text{bar}" />
 
@@ -19,7 +19,7 @@ Compressor pressure ratio (absolute pressures):
 
 <img src="https://latex.codecogs.com/svg.image?r_p=\frac{P_2}{P_1}=\frac{13.02\ \text{bar}}{3.73\ \text{bar}}=3.49" />
 
-Compared with R-134a (r_p = 3.64), the R-1234yf pressure ratio is slightly lower.
+Compared with R-134a (<img src="https://latex.codecogs.com/svg.image?r_p=3.64" />), the R-1234yf pressure ratio is slightly lower.
 
 #### Part B: Thermodynamic States
 
@@ -41,7 +41,7 @@ Compared with R-134a (r_p = 3.64), the R-1234yf pressure ratio is slightly lower
 
 <img src="https://latex.codecogs.com/svg.image?s_{2s}=s_1=1.5987\ \text{kJ/(kg}\cdot\text{K)},\quad P_{2s}=P_2=13.02\ \text{bar}" />
 
-At 50 °C, s_f = 1.2312 < s_2s < s_g = 1.6092 kJ/(kg·K), so state 2s lies **inside the saturation dome** (saturated mixture). Linear interpolation:
+At 50 °C, <img src="https://latex.codecogs.com/svg.image?s_f=1.2312<s_{2s}<s_g=1.6092\ \text{kJ/(kg}\cdot\text{K)}" />, so state 2s lies inside the saturation dome (saturated mixture). By linear interpolation:
 
 <img src="https://latex.codecogs.com/svg.image?h_{2s}=h_f+(h_g-h_f)\cdot\frac{s_{2s}-s_f}{s_g-s_f}=269.85+(391.98-269.85)\cdot\frac{1.5987-1.2312}{1.6092-1.2312}=388.5875\ \text{kJ/kg}" />
 
