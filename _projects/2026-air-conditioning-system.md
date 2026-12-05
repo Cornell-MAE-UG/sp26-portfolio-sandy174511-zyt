@@ -5,10 +5,9 @@ description: Class project
 technologies: []
 image: 
 ---
-# MAE 2210 – Automobile Air-Conditioning System
 ### R-134a Baseline and Conversion to R-1234yf
 
-## Part A: R-1234yf Operating Pressures
+#### Part A: R-1234yf Operating Pressures
 
 Both saturation temperatures are held fixed (T_e = 5 °C, T_c = 50 °C). Values from the R-1234yf saturated-temperature table:
 
@@ -22,7 +21,7 @@ Compressor pressure ratio (absolute pressures):
 
 Compared with R-134a (r_p = 3.64), the R-1234yf pressure ratio is slightly lower.
 
-## Part B: Thermodynamic States
+#### Part B: Thermodynamic States
 
 **State 1** – saturated vapor at 5 °C:
 
@@ -60,7 +59,7 @@ At 50 °C, s_f = 1.2312 < s_2s < s_g = 1.6092 kJ/(kg·K), so state 2s lies **ins
 | 3  | Saturated liquid, condenser outlet | 13.02 | 50 | 269.85  | – | – |
 | 4  | Expansion-valve outlet (x₄ = 0.396) | 3.73  | 5  | 269.85  | – | – |
 
-## Part C: R-1234yf System Performance
+#### Part C: R-1234yf System Performance
 
 **1. Refrigeration effect**
 
@@ -86,7 +85,7 @@ At 50 °C, s_f = 1.2312 < s_2s < s_g = 1.6092 kJ/(kg·K), so state 2s lies **ins
 
 <img src="https://latex.codecogs.com/svg.image?\dot{V}_1=\dot{m}v_1=0.06724\ \text{kg/s}\cdot0.0482\ \text{m}^3/\text{kg}=3.24\times10^{-3}\ \text{m}^3/\text{s}=11.667\ \text{m}^3/\text{h}" />
 
-## Part D: Evaluation of the Conversion
+#### Part D: Evaluation of the Conversion
 
 **1. Mass flow rate change**
 
